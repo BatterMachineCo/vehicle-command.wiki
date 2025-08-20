@@ -14,7 +14,7 @@
 * 동일 도메인으로 배포된 API, Telemetry 서비스
 * 해당 도메인 SSL 인증서 (tls.crt, tls.key)
   * 인증서 발급 후 Kubernetes Secret에 등록 필요
-  * 발급 업데이트 방법 : (작성중)
+  * [발급 업데이트 방법](https://github.com/BatterMachineCo/drev-k8s-system/wiki/9.-Secret-관리-(SSL,-Key))
 
 
 ## 배포 방법
