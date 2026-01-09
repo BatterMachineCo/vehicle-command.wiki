@@ -32,6 +32,9 @@ This page explains why Vehicle Command is managed in a separate repository and h
   - After issuing the certificate, it must be registered as a Kubernetes Secret
   - Reference: [SSL issuance/update guide](https://github.com/BatterMachineCo/drev-k8s-system/wiki/9.-Secret-%EA%B4%80%EB%A6%AC-(SSL,-Key))
 
+### Tesla Private Key
+
+The Tesla Private Key must exist in the same namespace as tesla-key-secret under the name private_key.
 ---
 
 ## 4) Deployment method (GitHub Actions)
