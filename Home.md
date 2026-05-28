@@ -14,7 +14,7 @@ This page explains why Vehicle Command is managed in a separate repository and h
 ## 2) Deployment status
 - Global: `vehicle-command.drev.ai`
 - China: `vehicle-command.drev.asia`
-- Test: `vehicle-command.drev.kr` (deployed to a separate test cluster - 'test-telemetry')
+- Test: `vehicle-command.drev.kr` (deployed to a separate test cluster - 'test-telemetry') -> Disable since it is not currently in use
 
 ---
 
